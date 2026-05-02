@@ -23,7 +23,7 @@ dependencies:
 
   # Utils
   clock: 1.1.2
-  package_info_plus: ^9.0.0
+  package_info_plus: ^10.1.0
 
   # Code Generation
   json_annotation: ^4.10.0
